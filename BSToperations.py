@@ -148,7 +148,7 @@ b1.count(b1.root)
 print("\nTotal number of nodes in BST :",b1.cnt)
 b1.count(b1.root.left)
 print("\nTotal number of nodes in left subtree  :",b1.cnt)
-b1.count(b1.root.right)
+b1.count(b1.root.right)+
 print("\nTotal number of nodes in right subtree  :",b1.cnt)
 print("\nlevel order is:")
 b1.level_order(b1.root)
